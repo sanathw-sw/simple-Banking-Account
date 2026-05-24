@@ -8,7 +8,7 @@ class BankAccount {
     public BankAccount(String userName, String password) {
         this.userName = userName;
         this.password = password;
-        this.balance = 0.0; // initial balance = 0
+        this.balance = 0.0; // 
     }
 
     // Login check
